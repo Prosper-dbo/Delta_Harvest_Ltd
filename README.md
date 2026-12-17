@@ -145,10 +145,6 @@ These limitations are useful improvement opportunities and should be addressed b
 
 ## Author
 
-**Rosper**
+**Prosper**
 
 Add your professional name, GitHub profile, and LinkedIn profile before publishing.
-
-## Disclaimer
-
-This project is intended for learning and portfolio demonstration. Confirm that you have permission to publish any company data or business-specific information before making the repository public.
